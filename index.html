@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Curius Anchor Test</title>
+<style>
+/* VOICE: clinical lab notebook. IDEA: a numbered test sheet. PICTURE: the test cases themselves.
+   COLOUR: white, ink, one blue for target outlines. TYPE: Spectral + Inter. LAYOUT: one reading column. */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Spectral:wght@500&display=swap');
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#e9e7f2);--mute:light-dark(#5d5a66,#9c99ab);--acc:light-dark(#1d2bd8,#8f99ff);--line:light-dark(#e3e1ea,#262838)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:700px;margin:0 auto;padding:clamp(24px,5vw,56px) max(5vw,16px)}
+h1,h2{font-family:Spectral,Georgia,serif;font-weight:500;line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(32px,6vw,44px);margin:0 0 8px}
+h2{font-size:24px;margin:40px 0 8px;padding-top:24px;border-top:1px solid var(--line)}
+.ver{font-size:14px;color:var(--mute)}
+.t{outline:2px dashed var(--acc);outline-offset:2px;border-radius:2px}
+.how{font-size:14px;color:var(--mute);margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<h1>Curius anchor test</h1>
+<p class="ver" id="version">Page version 1 · published 4 Dec 2026</p>
+<p>Each section below has one passage with a dashed blue outline. Highlight exactly the outlined text with Curius. The outline is only a guide for you; Curius will see it as ordinary page text. Later versions of this page will change things around each passage.</p>
+
+<h2 id="case-a">A. Control</h2>
+<p class="how">Nothing here will change.</p>
+<p>The lighthouse keeper logged every passing ship in a green ledger. <span class="t">Her entries were short, precise, and never once mentioned the weather.</span> Visitors found this strange, given the job.</p>
+
+<h2 id="case-b">B. Surrounding text</h2>
+<p class="how">The sentences before and after the passage will be rewritten. The passage itself will stay the same.</p>
+<p>Copper kettles were once a common wedding gift in the valley. <span class="t">Most of them ended up as planters on the porch within a decade.</span> Nobody seemed to mind much.</p>
+
+<h2 id="case-c">C. One word changed inside</h2>
+<p class="how">One word inside the passage will be swapped.</p>
+<p>The orchard had two hundred trees and one stubborn goat. <span class="t">Every autumn the goat ate the lowest apples before anyone could pick them.</span></p>
+
+<h2 id="case-d">D. Punctuation and spacing inside</h2>
+<p class="how">The words will stay the same. The quote marks, dashes, and spacing will change.</p>
+<p><span class="t">The sign on the bakery door said "back in 10 minutes" - it had said so since Tuesday.</span> Regulars had started leaving notes under it.</p>
+
+<h2 id="case-e">E. Passage moved</h2>
+<p class="how">This paragraph will be moved to the bottom of the page, unchanged.</p>
+<p>The night bus had exactly one regular passenger. <span class="t">He always sat behind the driver and read train timetables for fun.</span></p>
+
+<h2 id="case-f">F. Duplicate appears</h2>
+<p class="how">An identical copy of the passage will be added near the top of the page.</p>
+<p>The museum's smallest exhibit was a single brass key. <span class="t">No one on staff knew which door it had originally opened.</span></p>
+
+<h2 id="case-g">G. Passage deleted</h2>
+<p class="how">This passage will be removed entirely.</p>
+<p>The ferry schedule changed every spring. <span class="t">The harbourmaster announced it by chalking the new times onto a slate by the pier.</span></p>
+
+<h2 id="case-h">H. Formatting added</h2>
+<p class="how">The text will stay the same, but some words in the middle will become bold and a link.</p>
+<p><span class="t">The radio club met in a converted grain silo on the edge of town.</span> Reception was excellent.</p>
+
+<h2 id="case-i">I. Formatting removed (highlight crosses tags)</h2>
+<p class="how">Make sure your highlight covers the bold and italic words. Later, that formatting will be removed and the text will stay the same.</p>
+<p><span class="t">The chess tournament was won by a <strong>nine-year-old</strong> who had learned the game <em>only last summer</em> from her grandfather.</span></p>
+
+<h2 id="case-j">J. Passage truncated</h2>
+<p class="how">The second half of the passage will be cut, and the first half will stay.</p>
+<p><span class="t">The village choir rehearsed every Thursday in the library, because the church hall had a leaking roof that the council kept promising to fix.</span></p>
+
+<h2 id="end">End of page</h2>
+<p>That's the last case.</p>
+</main>
+</body>
+</html>
